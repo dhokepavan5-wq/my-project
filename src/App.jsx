@@ -13,7 +13,7 @@ const info = [
     head: "Mountain View",
     para: "A peaceful mountain landscape with fresh air"
   },
-  {git init
+  {
     img :"https://plus.unsplash.com/premium_photo-1661908853318-893732a14e42?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Q2l0eSUyMExpZ2h0c3xlbnwwfHwwfHx8MA%3D%3D",
     head: "City Lights",
     para: "Night view of a city full of lights and life"
